@@ -51,7 +51,7 @@ Patches a system
 | key | description | optional? |
 |-----|-------------|-----------|
 | token | A token to auth the request | no |
-| [system data] | The data to patch the system with. See `Systems` below for keys | yes\* |
+| [system data] | The data to patch the system with. See `Systems` for keys | yes\* |
 
 > **Note:** All keys should be top level on the object, eg: `{token: "", name: "Test"}`  
 \* = Keys are all optional
@@ -74,7 +74,7 @@ Creates a new member
 | key | description | optional? |
 |-----|-------------|-----------|
 | token | A token to auth the request | no |
-| [member data] | The data to patch the member with. See `Members` below for keys | yes\* |
+| [member data] | The data to patch the member with. See `Members` for keys | yes\* |
 
 **Note:** This method works the same as above  
 \* = Keys are all optional
@@ -131,7 +131,7 @@ Patches a member
 |-----|-------------|-----------|
 | id | ID of the member to patch | no |
 | token | A token to auth the request | no |
-| [member data] | The data to patch the member with. See `Members` below for keys | yes\* |
+| [member data] | The data to patch the member with. See `Members` for keys | yes\* |
 
 **Note:** This method works the same as creating a member and patching a system  
 \* = Keys are all optional
