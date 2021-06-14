@@ -1,0 +1,1 @@
+credit to [xSke](https://github.com/xSke) for Pluralkit
