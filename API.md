@@ -86,7 +86,7 @@ Returns new Member object
 Throws for the following:
 - Token not supplied
 - Token incorrect (failed to auth)
-- Invalid system data (bad request or didn't pass lib's tests)
+- Invalid member data (bad request or didn't pass lib's tests)
 
 ### getMember(opts)
 Fetches a member
@@ -198,6 +198,7 @@ An array of Switch objects, including a Map of full member objects (if `raw = fa
 
 **Errors**  
 - ID not supplied
+- No switches logged
 - Switches not visible (auth failed)
 - Member list not visible (auth failed; only if `raw = false`)
 
@@ -216,6 +217,7 @@ A Switch object with a Map of the full Member objects
 **Errors**  
 Throws for the following:
 - ID not supplied
+- No switches logged
 - Fronters not visible (auth failed)
 
 ---
