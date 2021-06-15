@@ -12,13 +12,13 @@ See PK's [docs](https://pluralkit.me) for more info on each property
 | avatar_url | string? | Validated before patching |
 | tz | string | Converted to a valid timezone abbreviation before patching |
 | created | Date | |
-| description_privacy | string? | Either `public` or `private`; will accept and convert bools before patching |
+| description_privacy | string? | `public`, `private`, or a bool (true = public) |
 | member_list_privacy | string? | See above |
 | front_privacy | string? | See above |
 | front_history_privacy | string? | See above |
 
 ## Methods
-> **Note:** While all token arguments are marked as *not* optional, if the API instance has a token attached then it can be omitted
+> **Note:** While some token arguments are marked as *not* optional, if the API instance has a token attached then it can be omitted
 
 ### patch(token)
 Patches the system using the object's properties
