@@ -5,6 +5,7 @@ Messages can't be instantiated directly; see the API page for getting them
 See the PK [docs](https://pluralkit.me) for more info on each property
 
 | key | type | notes |
+|-----|------|-------|
 | timestamp | Date | |
 | id | string | |
 | original | string | |
