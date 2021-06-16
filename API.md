@@ -1,7 +1,7 @@
 # The API Instance
 You can get started by `import`ing the library and creating a `new` instance:
 ```js
-import PKAPI from 'pk.js";
+import PKAPI from 'pkapi.js";
 const api = new PKAPI();'
 ```
 
