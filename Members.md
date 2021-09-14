@@ -13,6 +13,7 @@ See PK's [docs](https://pluralkit.me) for more info on each property
 | pronouns | string? | |
 | color | string? | validated using [tinycolor2](https://npmjs.com/package/tinycolor2); accepts anything tc does |
 | avatar_url | string? | validated before patching/creating |
+| banner | string? | Validated before patching |
 | birthday | Date? | validated using [chrono-node](https://npmjs.org/package/chrono-node) |
 | proxy_tags | Object[] | see table below |
 | keep_proxy | bool | |
