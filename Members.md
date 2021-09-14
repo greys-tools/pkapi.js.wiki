@@ -12,7 +12,7 @@ See PK's [docs](https://pluralkit.me) for more info on each property
 | description | string? | |
 | pronouns | string? | |
 | color | string? | validated using [tinycolor2](https://npmjs.com/package/tinycolor2); accepts anything tc does |
-| avatar_url | string? | validated before patching/creating |
+| avatar_url | string? | validated before patching |
 | banner | string? | Validated before patching |
 | birthday | Date? | validated using [chrono-node](https://npmjs.org/package/chrono-node) |
 | proxy_tags | Object[] | see table below |
