@@ -10,6 +10,7 @@ See PK's [docs](https://pluralkit.me) for more info on each property
 | description | string? | |
 | tag | string?| |
 | avatar_url | string? | Validated before patching |
+| banner | string? | Validated before patching |
 | tz | string | Converted to a valid timezone abbreviation before patching |
 | created | Date | |
 | description_privacy | string? | `public`, `private`, or a bool (true = public) |
