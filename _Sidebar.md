@@ -2,6 +2,9 @@
 ## [API](https://github.com/greysdawn/pk.js/wiki/api)
 ## [Systems](https://github.com/greysdawn/pk.js/wiki/systems)
 ## [Members](https://github.com/greysdawn/pk.js/wiki/members)
+## [Groups](https://github.com/greysdawn/pk.js/wiki/groups)
 ## [Switches](https://github.com/greysdawn/pk.js/wiki/switches)
 ## [Messages](https://github.com/greysdawn/pk.js/wiki/messages)
-
+## [System Guild Settings](https://github.com/greysdawn/pk.js/wiki/system-guild-settings)
+## [Member Guild Settings](https://github.com/greysdawn/pk.js/wiki/member-guild-settings)
+## [API Error](https://github.com/greysdawn/pk.js/wiki/api-error)
