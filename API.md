@@ -33,9 +33,10 @@ Fetches a system
 | fronters | Fetches the system's current fronters, using the Switch format |
 | groups   | Fetch the system's groups, `Map`ing by their IDS |
 | switches | Fetches an array of Switch objects for the system |
+| settings | Fetches the settings object for the system (appears in the `.config` property) |
 
 **Returns**  
-A new `System` object
+A new System object
 
 **Errors**  
 Throws for the following reasons:
@@ -66,6 +67,22 @@ Throws for the following:
 - Token not supplied
 - Token incorrect (failed to auth)
 - Invalid system data (bad request or failed lib's tests)
+
+### getSystemSettings(data) [v2 only]
+Fetches config settings for a system
+
+**Options**
+| key | description | optional? |
+|-----|-------------|-----------|
+| token | A token to auth the request | yes |
+
+**Returns**
+Returns a new SystemSettings object
+
+**Errors**
+Throws for the following:
+- Token not supplied
+- Token incorrect (failed to auth)
 
 ### getSystemGuildSettings(data) [v2 only]
 Fetches settings for a specific guild

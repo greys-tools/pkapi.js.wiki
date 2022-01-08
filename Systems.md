@@ -12,7 +12,6 @@ See PK's [docs](https://pluralkit.me) for more info on each property
 | tag | string?| |
 | avatar_url | string? | Validated before patching |
 | banner | string? | Validated before patching |
-| tz | string | Converted to a valid timezone abbreviation before patching |
 | created | Date | |
 | privacy | Object | validated before patching |
 
@@ -34,7 +33,7 @@ Patches the system using the object's properties
 **Arguments**
 | name | description | optional? |
 |------|-------------|-----------|
-| token | A token to auth the request | no |
+| token | A token to auth the request | yes |
 
 **Returns**  
 A System object with the updated info
@@ -50,7 +49,7 @@ Creates a new member
 **Options**
 | key | description | optional? |
 |-----|-------------|-----------|
-| token | A token to auth the request | no |
+| token | A token to auth the request | yes |
 | [member data] | The data to patch the member with. See `Members` for keys | yes\* |
 
 > \* = All keys except "name" are optional
@@ -70,11 +69,11 @@ Fetches a member
 **Arguments**
 | name | description | optional? |
 |------|-------------|-----------|
-| member | ID of the member to fetch | no |
-| token | A token to auth the request | yes |
+| member | ID of the member to fetch | yes |
+| token | A token to auth the request | no |
 
 **Returns**  
-A new Member object. Also adds/updates the member in the `members` Map on the system
+A new Member object. Also adds to/updates the member in the `members` Map on the system
 
 **Errors**  
 Throws for the following:
@@ -88,7 +87,7 @@ Fetches the member list
 **Arguments**
 | name | description | optional? |
 |------|-------------|-----------|
-| token | A token to auth the request | yes |
+| token | A token to auth the request | no |
 
 **Returns**  
 A new Map of Member objects. Also sets the `members` Map
@@ -105,7 +104,7 @@ Deletes a member
 | name | description | optional? |
 |------|-------------|-----------|
 | member | ID of the member to delete | no |
-| token | A token to auth the request | no |
+| token | A token to auth the request | yes |
 
 **Returns**  
 Nothing
@@ -124,7 +123,7 @@ Creates a new group
 **Options**
 | name | description | optional? |
 |------|-------------|-----------|
-| token | A token to auth the request | no |
+| token | A token to auth the request | yes |
 | [group data] | The data to patch the group with. See `Groups` for keys | yes\* |
 
 > \* = All keys except "name" are optional
@@ -143,7 +142,7 @@ Fetches the system's groups
 **Arguments**
 | name | description | optional? |
 |------|-------------|-----------|
-| token | A token to auth the request | yes |
+| token | A token to auth the request | no |
 
 **Returns**  
 A Map of Group objects, keyed by their ID. Also sets the `groups` Map
@@ -160,7 +159,7 @@ Fetches a specific group
 | name | description | optional? |
 |------|-------------|-----------|
 | group | ID of the group to get | no |
-| token | A token to auth the request | yes |
+| token | A token to auth the request | no |
 
 **Returns**  
 New Group object. Also adds it to the `groups` Map
@@ -177,7 +176,7 @@ Deletes a group
 | name | description | optional? |
 |------|-------------|-----------|
 | group | ID of the group to delete | no |
-| token | A token to auth the request | no |
+| token | A token to auth the request | yes |
 
 **Returns**  
 Nothing
@@ -202,7 +201,7 @@ Creates a new switch
 \* = Uses empty array (no members) if not supplied
 
 **Returns**  
-Nothing
+A new Switch object
 
 **Errors** 
 Throws for the following:
@@ -215,11 +214,11 @@ Fetches the system's switches
 **Arguments**
 | key | description | optional? |
 |-----|-------------|-----------|
-| token | A token to auth the request | yes |
+| token | A token to auth the request | no |
 | raw | Whether members should be resolved or not; true means **no** member objects
 
 **Returns**  
-An array of Switch objects, including a Map of full member objects (if `raw = false`)
+An array of Switch objects, including a Map of full member objects (if `raw = false`). Also updates the `switches` Map
 
 **Errors**  
 - No switches logged
@@ -232,7 +231,7 @@ Fetches the system's fronters
 **Arguments**
 | key | description | optional? |
 |-----|-------------|-----------|
-| token | A token to auth the request | yes |
+| token | A token to auth the request | no |
 
 **Returns** 
 A Switch object with a Map of the full Member objects
@@ -262,6 +261,21 @@ Throws for the following:
 
 ---
 
+### getSettings(token) [v2 only]
+Fetches system config settings
+
+**Arguments**
+| name | description | optional? |
+|------|-------------|-----------|
+| token | A token to auth the request | yes |
+
+**Returns**  
+A new SystemSettings object. Also sets the `config` property
+
+**Errors**  
+Throws for the following:
+- Token invalid or not supplied
+
 ### getGuildSettings(guild, token) [v2 only]
 Fetches guild settings
 
@@ -272,7 +286,7 @@ Fetches guild settings
 | token | A token to auth the request | no |
 
 **Returns**  
-A new SystemGuildSettings object. Also adds/
+A new SystemGuildSettings object. Also adds to/updates the `settings` Map
 
 **Errors**  
 Throws for the following:
