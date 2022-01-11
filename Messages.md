@@ -11,8 +11,10 @@ See the PK [docs](https://pluralkit.me) for more info on each property
 | original | string | |
 | channel | string | |
 | sender | string | |
-| system | System | full system object |
-| member | Member | full member object |
+| system | System? | full system object if available\* |
+| member | Member? | full member object if available\* |
+
+> \* = If the system or member is deleted after the message is sent, **both** of these fields will be null, regardless of which was deleted
 
 ## Methods
 (None; purely informational)
