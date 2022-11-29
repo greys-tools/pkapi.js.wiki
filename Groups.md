@@ -9,12 +9,12 @@ See PK's [docs](https://pluralkit.me) for more info on each property
 |-----|------|-------|
 | id | string | |
 | uuid | string | |
-| name | string | |
-| display_name | string | |
-| description | string | |
-| icon | string | validated before patching |
-| banner | string | validated before patching |
-| color | string | validated before patching |
+| name | string | required on creation |
+| display_name | string? | |
+| description | string? | |
+| icon | string? | validated before patching |
+| banner | string? | validated before patching |
+| color | string? | validated before patching |
 | created | Date | |
 | privacy | Object | validated before patching |
 

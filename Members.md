@@ -9,7 +9,7 @@ See PK's [docs](https://pluralkit.me) for more info on each property
 | id | string | |
 | uuid | string | |
 | system | string | |
-| name | string | |
+| name | string | required on creation |
 | display_name | string? | |
 | description | string? | |
 | pronouns | string? | |
