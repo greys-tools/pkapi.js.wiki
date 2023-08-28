@@ -10,6 +10,7 @@ See the PK [docs](https://pluralkit.me) for more info on each property
 | id | string | |
 | original | string | |
 | channel | string | |
+| guild | string | |
 | sender | string | |
 | system | System? | full system object if available\* |
 | member | Member? | full member object if available\* |

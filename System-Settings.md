@@ -10,6 +10,7 @@ See PK's [docs](https://pluralkit.me) for more info on each property
 | latch_timeout | int | The number of hours before latch times out |
 | member_default_private | boolean | Does *not* affect member creation from the API |
 | group_default_prviate | boolean | Does *not* affect group creation from the API |
+| show_private_info | boolean | |
 | member_limit | int | Read-only, cannot be patched |
 | group_limit | int | Read-only, cannot be patched |
 

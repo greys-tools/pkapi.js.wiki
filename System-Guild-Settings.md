@@ -9,18 +9,8 @@ See PK's [docs](https://pluralkit.me) for more info on each property
 |-----|------|-------|
 | guild | string | not present in API itself- added when instantiated |
 | proxying_enabled | boolean | |
-| autoproxy_mode | string | see below |
-| autoproxy_member | string | ID of member for AP, required if mode is `member` |
 | tag | string | |
 | tag_enabled | boolean | |
-
-**Autoproxy mode vals**
-| name | description |
-|------|-------------|
-| off | turns AP off for the server |
-| front | uses current first fronter for AP |
-| latch | uses last proxied member for AP |
-| member | uses a specified member for AP. required `autoproxy_member` to be set |
 
 ## Methods
 > **Note:** While some token arguments are marked as *not* optional, if the API instance has a token attached then it can be omitted

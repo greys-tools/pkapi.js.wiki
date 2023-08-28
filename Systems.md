@@ -10,8 +10,10 @@ See PK's [docs](https://pluralkit.me) for more info on each property
 | name | string? | |
 | description | string? | |
 | tag | string?| |
-| avatar_url | string? | Validated before patching |
-| banner | string? | Validated before patching |
+| pronouns | string? | |
+| avatar_url | string? | validated before patching |
+| banner | string? | validated before patching |
+| color | string? | validated before patching |
 | created | Date | |
 | privacy | Object | validated before patching |
 
@@ -19,6 +21,7 @@ See PK's [docs](https://pluralkit.me) for more info on each property
 | key | type | notes |
 |-----|------|-------|
 | description_privacy | string? | for patching, can be set to `public`, `private`, or a bool (true = public) |
+| pronoun_privacy | string? | see above |
 | member_list_privacy | string? | See above |
 | group_list_privacy | string? | See above |
 | front_privacy | string? | See above |
@@ -287,6 +290,23 @@ Fetches guild settings
 
 **Returns**  
 A new SystemGuildSettings object. Also adds to/updates the `settings` Map
+
+**Errors**  
+Throws for the following:
+- Token invalid
+- Guild ID invalid
+
+### getAutoproxySettings(guild, token) [v2 only]
+Fetches autoproxy settings
+
+**Arguments**
+| name | description | optional? |
+|------|-------------|-----------|
+| guild | ID of the guild to get settings for | no |
+| token | A token to auth the request | no |
+
+**Returns**  
+A new SystemAutoproxyConfig object. Also adds to/updates the `autoproxySettings` Map
 
 **Errors**  
 Throws for the following:

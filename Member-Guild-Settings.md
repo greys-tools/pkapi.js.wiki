@@ -8,8 +8,10 @@ See PK's [docs](https://pluralkit.me) for more info on each property
 | key | type | notes |
 |-----|------|-------|
 | guild | string | not present in API itself- added when instantiated |
-| dispaly_name | string | |
+| member | string | not present in API itself- added when instantiated |
+| display_name | string | |
 | avatar_url | string | validated before patching |
+| keep_proxy | boolean | |
 
 ## Methods
 > **Note:** While some token arguments are marked as *not* optional, if the API instance has a token attached then it can be omitted

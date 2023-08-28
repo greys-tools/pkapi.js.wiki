@@ -11,15 +11,20 @@ See PK's [docs](https://pluralkit.me) for more info on each property
 | system | string | |
 | name | string | required on creation |
 | display_name | string? | |
-| description | string? | |
-| pronouns | string? | |
 | color | string? | validated using [tinycolor2](https://npmjs.com/package/tinycolor2); accepts anything tc does |
-| avatar_url | string? | validated before patching |
-| banner | string? | validated before patching |
 | birthday | Date? | validated using [chrono-node](https://npmjs.org/package/chrono-node) |
+| pronouns | string? | |
+| avatar_url | string? | validated before patching |
+| webhook_avatar_url | string? | validated before patching |
+| banner | string? | validated before patching |
+| description | string? | |
+| created | Date | |
 | proxy_tags | Object[] | see table below |
 | keep_proxy | bool | |
-| created | Date | |
+| tts | bool | |
+| autoproxy_enabled | bool | |
+| message_count | int? | |
+| last_message_timestamp | Date? | |
 | privacy | Object | validated before patching |
 
 **Privacy object**
@@ -29,10 +34,11 @@ See PK's [docs](https://pluralkit.me) for more info on each property
 | visibility | string? |
 | name_privacy | string? |
 | description_privacy | string? |
-| avatar_privacy | string? |
 | birthday_privacy | string? |
 | pronoun_privacy | string? |
+| avatar_privacy | string? |
 | metadata_privacy | string? |
+| proxy_privacy | string? |
 
 **Proxy tags**
 | key | type |

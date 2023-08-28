@@ -22,9 +22,11 @@ See PK's [docs](https://pluralkit.me) for more info on each property
 *For patching, all can be set to `public`, `private`, or a bool (true = public)*
 | key | type |
 |-----|------|
+| name_privacy | string? |
 | description_privacy | string? |
 | icon_privacy | string? |
 | list_privacy | string? |
+| metadata_privacy | string ? |
 | visibility | string? |
 
 ## Methods
