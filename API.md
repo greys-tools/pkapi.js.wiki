@@ -11,6 +11,7 @@ const api = new PKAPI();
 | base_url | The URL for accessing the API, eg. `localhost:8080` for local testing | yes | `https://api.pluralkit.me` |
 | version | The version of the API to use | yes | `2` |
 | token | A system token to use for authorizing requests | yes | `undefined` |
+| user_agent | A string to use for the `User-Agent` header when sending requests | yes | `PKAPI.js/<version>` |
 
 > **Note:** A token being given here will **always** override tokens used in options/arguments. 
 Only set the token if you're *only* planning to affect one system with this instance!
