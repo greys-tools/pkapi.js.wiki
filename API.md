@@ -124,6 +124,45 @@ Throws for the following:
 - Invalid guild (no settings exist)
 - Invalid settings data (bad request or failed lib's tests)
 
+### getSystemAutoproxySettings(data) [v2 only]
+Fetches autoproxy settings for a specific guild
+
+**Options**  
+| key | description | optional? |
+|-----|-------------|-----------|
+| guild | A guild ID to get data from | no |
+| token | A token to auth the request | no |
+
+**Returns**  
+A new SystemAutoproxySettings object
+
+**Errors**  
+Throws for the following:
+- Token not supplied
+- Guild ID not supplied
+- Token incorrect (failed to auth)
+- Settings don't exist for given guild
+
+### patchSystemAutoproxySettings(data) [v2 only]
+Patches autoproxy settings for a specific guild
+
+**Options**  
+| key | description | optional? |
+|-----|-------------|-----------|
+| guild | The guild ID to patch | no |
+| token | A token to auth the request | no |
+| [system autoproxy settings data] | The data to patch the settings with. See `System Autoproxy Settings` for keys | yes\* |
+
+**Returns**  
+New SystemAutoproxySettings object
+
+**Errors**  
+Throws for the following:
+- Token not supplied
+- Token incorrect (failed to auth)
+- Invalid guild (no settings exist)
+- Invalid settings data (bad request or failed lib's tests)
+
 ---
 ## Member Methods
 ### createMember(data)
