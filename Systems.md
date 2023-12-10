@@ -36,7 +36,7 @@ Patches the system using the object's properties
 **Arguments**
 | name | description | optional? |
 |------|-------------|-----------|
-| token | A token to auth the request | yes |
+| token | A token to auth the request | no |
 
 **Returns**  
 A System object with the updated info
@@ -72,8 +72,8 @@ Fetches a member
 **Arguments**
 | name | description | optional? |
 |------|-------------|-----------|
-| member | ID of the member to fetch | yes |
-| token | A token to auth the request | no |
+| member | ID of the member to fetch | no |
+| token | A token to auth the request | yes |
 
 **Returns**  
 A new Member object. Also adds to/updates the member in the `members` Map on the system
@@ -90,7 +90,7 @@ Fetches the member list
 **Arguments**
 | name | description | optional? |
 |------|-------------|-----------|
-| token | A token to auth the request | no |
+| token | A token to auth the request | yes |
 
 **Returns**  
 A new Map of Member objects. Also sets the `members` Map
@@ -107,7 +107,7 @@ Deletes a member
 | name | description | optional? |
 |------|-------------|-----------|
 | member | ID of the member to delete | no |
-| token | A token to auth the request | yes |
+| token | A token to auth the request | no |
 
 **Returns**  
 Nothing
@@ -139,13 +139,14 @@ Throws for the following:
 - Token invalid
 - Data invalid
 
-### getGroups(token) [v2 only]
+### getGroups(token, with_members) [v2 only]
 Fetches the system's groups
 
 **Arguments**
 | name | description | optional? |
 |------|-------------|-----------|
-| token | A token to auth the request | no |
+| token | A token to auth the request | yes |
+| with_members | boolean; Option to fetch members with groups | yes |
 
 **Returns**  
 A Map of Group objects, keyed by their ID. Also sets the `groups` Map
@@ -162,7 +163,7 @@ Fetches a specific group
 | name | description | optional? |
 |------|-------------|-----------|
 | group | ID of the group to get | no |
-| token | A token to auth the request | no |
+| token | A token to auth the request | yes |
 
 **Returns**  
 New Group object. Also adds it to the `groups` Map
@@ -179,7 +180,7 @@ Deletes a group
 | name | description | optional? |
 |------|-------------|-----------|
 | group | ID of the group to delete | no |
-| token | A token to auth the request | yes |
+| token | A token to auth the request | no |
 
 **Returns**  
 Nothing
@@ -211,14 +212,16 @@ Throws for the following:
 - Token not supplied
 - Token invalid (auth failed)
 
-### getSwitches(token, raw)
+### getSwitches(token, raw, before, limit)
 Fetches the system's switches
 
 **Arguments**
 | key | description | optional? |
 |-----|-------------|-----------|
-| token | A token to auth the request | no |
-| raw | Whether members should be resolved or not; true means **no** member objects
+| token | A token to auth the request | yes |
+| raw | boolean; Whether members should be resolved or not; true means **no** member objects | yes |
+| before | Date; A timestamp to fetch switches before | yes |
+| limit | int; The number of switches to fetch (default 100) | yes |
 
 **Returns**  
 An array of Switch objects, including a Map of full member objects (if `raw = false`). Also updates the `switches` Map
@@ -234,7 +237,7 @@ Fetches the system's fronters
 **Arguments**
 | key | description | optional? |
 |-----|-------------|-----------|
-| token | A token to auth the request | no |
+| token | A token to auth the request | yes |
 
 **Returns** 
 A Switch object with a Map of the full Member objects

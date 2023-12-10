@@ -17,6 +17,7 @@ See PK's [docs](https://pluralkit.me) for more info on each property
 | color | string? | validated before patching |
 | created | Date | |
 | privacy | Object | validated before patching |
+| members | Array\<string\>\|Map\<Member\>? | fetched manually or when `with_members` is supplied (see: `System.getGroups()`)
 
 **Privacy object**
 *For patching, all can be set to `public`, `private`, or a bool (true = public)*

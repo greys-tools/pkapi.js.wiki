@@ -11,6 +11,8 @@ See PK's [docs](https://pluralkit.me) for more info on each property
 | autoproxy_mode | string | see below |
 | autoproxy_member | string | ID of member for AP, required if mode is `member` |
 | last_latch_timestamp | Date? | |
+| avatar_url | string? | validated before patching |
+| display_name | string? | |
 
 **Autoproxy mode vals**
 | name | description |
