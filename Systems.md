@@ -139,7 +139,7 @@ Throws for the following:
 - Token invalid
 - Data invalid
 
-### getGroups(token, with_members) [v2 only]
+### getGroups(token, with_members, raw) [v2 only]
 Fetches the system's groups
 
 **Arguments**
@@ -147,6 +147,7 @@ Fetches the system's groups
 |------|-------------|-----------|
 | token | A token to auth the request | yes |
 | with_members | boolean; Option to fetch members with groups | yes |
+| raw | boolean; Whether the members returned are raw UUIDs | yes |
 
 **Returns**  
 A Map of Group objects, keyed by their ID. Also sets the `groups` Map
