@@ -10,6 +10,7 @@ See PK's [docs](https://pluralkit.me) for more info on each property
 | id | string | |
 | uuid | string | |
 | name | string | required on creation |
+| system | string? | available when `getGroup()` is used |
 | display_name | string? | |
 | description | string? | |
 | icon | string? | validated before patching |
